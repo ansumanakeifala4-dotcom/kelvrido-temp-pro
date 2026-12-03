@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827"><title>Kelvrido Temp Pro</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="wrap"><header><h1>Kelvrido Temp Pro</h1><p>Temporary number and SMS dashboard</p></header>
+<section class="panel"><h2>Account</h2><input id="email" type="email" placeholder="Email"><input id="password" type="password" placeholder="Password"><div class="actions"><button id="register">Create account</button><button id="login">Log in</button><button id="logout">Log out</button></div><p id="status">Please sign in or create an account.</p></section>
+<section class="panel"><h2>Subscription</h2><p>Choose a plan, then submit your Orange Money transaction reference for manual review.</p><select id="plan"><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="yearly">Yearly</option></select><p>Pay to Orange Money: <strong>+232 78 104447</strong></p><input id="paymentRef" placeholder="Orange Money transaction reference"><button id="submitPayment">Submit payment reference</button></section>
+<section class="panel"><h2>Virtual numbers</h2><p>Number search and rental require a configured server-side Twilio integration. Do not enter Twilio credentials on this page.</p><input id="country" placeholder="Country code, e.g. US"><button id="searchNumbers" disabled>Search numbers (not configured)</button></section>
+<section class="panel"><h2>Incoming SMS</h2><p>Messages will appear here after a verified Twilio webhook is deployed and configured.</p><div id="messages">No messages yet.</div></section>
+<footer>Use only for lawful communications and services you are authorized to access.</footer></main>
+<script src="firebase-config.js"></script><script type="module" src="app.js"></script></body></html>
